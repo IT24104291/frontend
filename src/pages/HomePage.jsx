@@ -49,10 +49,7 @@ function HomePage() {
           {items.map((item) => (
             <ItemCard
               key={item._id}
-              item={{
-                ...item,
-                manufactureDate: item.manufactureDate, // Include manufactureDate
-              }}
+              item={item} // Ensure manufactureDate is included
               onDelete={handleDelete}
             />
           ))}
